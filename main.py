@@ -8,6 +8,7 @@ from asteroidfield import AsteroidField
 from shot import Shot
 from button import Button
 #this is my first commit ever
+#im adding a text introducing myself so my name is washington and l love to code and play basketball"
 
 def main():
     pygame.init()
